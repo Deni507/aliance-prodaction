@@ -320,7 +320,6 @@ body {
     display: none;
   }
   .header-logo {
-    flex-grow: 1;
     justify-content: center;
     border: none;
   }
