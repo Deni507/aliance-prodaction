@@ -322,6 +322,7 @@ body {
   .header-logo {
     justify-content: center;
     border: none;
+    flex-grow: 1;
   }
   .mobile-menu-toggle {
     width: 80px;
