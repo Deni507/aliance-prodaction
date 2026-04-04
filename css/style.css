@@ -13,8 +13,9 @@ body {
 .mobile-menu {
   display: none;
   }
- html {
+.html {
   font-size: 16px;
+  overflow-x: hidden;
 }
 .navbar {
   display: flex;
@@ -454,9 +455,9 @@ body {
     display: none;
   }
   .header-logo {
-    flex-grow: 1;
     justify-content: center;
     border: none;
+    flex-grow: 1;
   }
   .mobile-menu-toggle {
     width: 80px;
