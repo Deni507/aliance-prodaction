@@ -6,6 +6,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/swiper-bundle.min.css">
   <link rel="stylesheet" href="css/normalize.css">
   <link rel="stylesheet" href="css/style.css">
   <title>Aliance Production</title>
@@ -82,8 +83,11 @@
         <div class="mobile-menu-line"></div>
       </a>
       <a href="./" class="header-logo">
-        <svg class="logo-svg">
+        <svg class="logo-svg logo-light">
   <use href="img/sprite.svg#logo-light"></use>
+</svg>
+        <svg class="logo-svg logo">
+  <use href="img/sprite.svg#logo"></use>
 </svg>
       </a>
       <!-- /.logo-link -->
@@ -115,72 +119,176 @@
        <h1 class="header-title">Комплексное обеспечение товарами и расходными материалами бизнеса</h1>
        <p class="header-text">Высокий уровень вовлечения представителей целевой аудитории является четким доказательством простого факта: высококачественный прототип будущего проекта напрямую зависит от анализа существующих паттернов поведения.</p>
        <div class="button">Подробнее о компании</div>
-     </div>
-     <ul class="header-features">
-      <li class="header-features-item">
-        <svg class="time" width="36" height="36">
+     </div> <!--хедер контент-->
+
+      
+      <!-- основной блок слайдера -->
+<div class="swiper features-slider">
+  <!-- обертка слайдера -->
+  <ul class="swiper-wrapper features-slider header-features">
+    <!-- слайды -->
+    <li class="swiper-slide header-features-item">
+      <svg class="time" width="36" height="36">
   <use href="img/sprite.svg#time"></use>
 </svg>
         <p class="header-features-text">Непрерывная работа c 2017 года</p>
-      </li>
-      <li class="header-features-item">
-        <svg class="certificate" width="36" height="36">
+    </li>
+    <li class="swiper-slide header-features-item"><svg class="certificate" width="36" height="36">
   <use href="img/sprite.svg#certificate"></use>
 </svg>
-        <p class="header-features-text">Вся продукция сертифицирована</p>
-      </li>
-      <li class="header-features-item">
-        <svg class="control" width="36" height="36">
+        <p class="header-features-text">Вся продукция сертифицирована</p></li>
+    <li class="swiper-slide header-features-item"><svg class="control" width="36" height="36">
   <use href="img/sprite.svg#control"></use>
 </svg>
-        <p class="header-features-text">Контроль качества на всех этапах</p>
-      </li>
-      <li class="header-features-item">
-        <svg class="delivery" width="36" height="36">
+        <p class="header-features-text">Контроль качества на всех этапах</p></li>
+    <li class="swiper-slide header-features-item"><svg class="delivery" width="36" height="36">
   <use href="img/sprite.svg#delivery"></use>
 </svg>
-        <p class="header-features-text">Возможны поставки по всей России</p>
-      </li>
-      <li class="header-features-item">
-        <svg class="speed" width="36" height="36">
+        <p class="header-features-text">Возможны поставки по всей России</p></li>
+    <li class="swiper-slide header-features-item"><svg class="speed" width="36" height="36">
   <use href="img/sprite.svg#speed"></use>
 </svg>
-        <p class="header-features-text">Оперативное производство</p>
-      </li>
-     </ul>
+        <p class="header-features-text">Оперативное производство</p></li>
+  </ul>
+
+  <div class="slider-buttons">
+    <!-- кнопки навигации -->
+  <div class="slider-button-prev">
+    <svg width="36" height="24">
+  <use href="img/sprite.svg#arrow-prev"></use>
+</svg></div>
+  <div class="slider-button-next">
+    <svg width="36" height="24">
+  <use href="img/sprite.svg#arrow-next"></use>
+</svg></div>
+  </div>
+</div>
+
+
+
      </div>
       </header>
       <section class="section section-light">
         <div class="container">
           <div class="separator"></div>
           <h2 class="section-title">схема работы</h2>
-          <ol class="steps">
-            <li class="steps-item">
-              <span class="steps-num">01</span>
+
+              <!-- Slider main container -->
+    <div class="swiper steps-slider">
+      <!-- Additional required wrapper -->
+      <ul class="swiper-wrapper steps">
+        <!-- Slides -->
+        <li class="swiper-slide steps-item"><span class="steps-num">01</span>
               <h3 class="steps-title">Знакомство</h3>
               <p class="steps-text">Безусловно, сплочённость команды профессионалов позволяет оценить значение форм воздействия.</p>
-              <a href="#" class="steps-link">Оставить заявку</a>
-            </li>
-            <li class="steps-item">
-              <span class="steps-num">02</span>
+              <a href="#" class="steps-link">Оставить заявку</a></li>
+        <li class="swiper-slide steps-item"><span class="steps-num">02</span>
               <h3 class="steps-title">Заключение <br> договора</h3>
-              <p class="steps-text">Лишь интерактивные прототипы призваны к ответу.</p>
-            </li>
-            <li class="steps-item">
-              <span class="steps-num">03</span>
+              <p class="steps-text">Лишь интерактивные прототипы призваны к ответу.</p></li>
+        <li class="swiper-slide steps-item"><span class="steps-num">03</span>
               <h3 class="steps-title">Производство</h3>
-              <p class="steps-text">А также стремящиеся вытеснить традиционное производство, нанотехнологии функционально разнесены на независимые <br> элементы.</p>
-            </li>
-            <li class="steps-item">
-              <span class="steps-num">04</span>
+              <p class="steps-text">А также стремящиеся вытеснить традиционное производство, нанотехнологии функционально разнесены на независимые <br> элементы.</p></li>
+        <li class="swiper-slide steps-item"><span class="steps-num">04</span>
               <h3 class="steps-title">Доставка</h3>
               <p class="steps-text">В частности, экономическая повестка сегодняшнего дня говорит о возможностях приоритизации <br> разума над эмоциями.</p>
             </li>
-          </ol>
-        </div>
+      </ul>
+      <div class="steps-buttons">
+      <div class="steps-button-prev"><svg width="36" height="24">
+  <use href="img/sprite.svg#arrow-prev"></use>
+</svg></div>
+      <div class="steps-button-next"><svg width="36" height="24">
+  <use href="img/sprite.svg#arrow-next"></use>
+</svg></div>
+      </div>
+    </div>
+    </div>
       </section>
   <!-- /.header -->
-  
+
+     <section class="section production">
+      <div class="container">
+        <div class="separator"></div>
+          <h2 class="section-title">Контрактное производство</h2>
+          <div class="cards">
+            <a href="#" class="card">
+            <div class="card-content">
+              <h3 class="card-title">Автомобильная химия</h3>
+            <p class="card-text">Безусловно, сплочённость команды профессионалов позволяет оценить значение форм воздействия.</p>
+            </div>
+            <img src="img/autohim.png" alt="автохимия" class="card-image">
+          </a>
+          <a href="#" class="card">
+            <div class="card-content">
+              <h3 class="card-title">Бытовая химия</h3>
+            <p class="card-text">А также стремящиеся вытеснить традиционное производство, нанотехнологии функционально разнесены на независимые элементы.</p>
+            </div>
+            <img src="img/bit-him.png" alt="бытовая химия" class="card-image">
+          </a>
+          <a href="#" class="card">
+            <div class="card-content">
+              <h3 class="card-title">Дезинфицирующие средства</h3>
+            <p class="card-text">Лишь интерактивные прототипы призваны к ответу.</p>
+            </div>
+            <img src="img/dezinfect.png" alt="дезинфекция" class="card-image">
+          </a>
+          <a href="#" class="card">
+            <div class="card-content">
+              <h3 class="card-title">Пищевые аэрозоли</h3>
+            <p class="card-text">Безусловно, сплочённость команды профессионалов позволяет оценить значение форм воздействия.</p>
+            </div>
+            <img src="img/dezinfect1.png" alt="дезинфекция" class="card-image">
+          </a>
+          <a href="#" class="card">
+            <div class="card-content">
+              <h3 class="card-title">Косметическая продукция</h3>
+            <p class="card-text">Лишь интерактивные прототипы призваны к ответу.</p>
+            </div>
+            <img src="img/autohim1.png" alt="автохимия" class="card-image">
+          </a>
+          <a href="#" class="card">
+            <div class="card-content">
+              <h3 class="card-title">Краски аэрозольные</h3>
+            <p class="card-text">А также стремящиеся вытеснить традиционное производство, нанотехнологии функционально разнесены на независимые элементы.</p> 
+            </div>
+            <img src="img/bit-him1.png" alt="бытовая химия" class="card-image">
+          </a></div>
+      </div>
+     </section>
+
+     <section class="section trade">
+      <div class="container">
+        <div class="separator"></div>
+          <h2 class="section-title">собственные торговые марки</h2>
+          <div class="stamps">
+            <div class="stamp">
+              <div class="stamp block">
+                 <div class="stamp-svg">
+              <svg width="140" height="121">
+  <use href="img/sprite.svg#agtech"></use>
+</svg>
+            </div>
+            <div class="stamp-trade-text">
+              <h3 class="stamps-title">Автохимия AG-Tech</h3>
+            <p class="stamps-text">Для современного мира разбавленное изрядной долей эмпатии, рациональное мышление создаёт предпосылки для поставленных обществом задач.</p>
+            </div>
+              </div>
+              <div class="stamp block">
+                <div class="stamp-svg">
+              <svg width="103" height="140">
+  <use href="img/sprite.svg#alprod"></use>
+        </svg>
+            </div>
+            <div class="stamp-trade-text">
+              <h3 class="stamps-title">Автохимия AP</h3>
+            <p class="stamps-text">Для современного мира разбавленное изрядной долей эмпатии, рациональное мышление создаёт предпосылки для поставленных обществом задач.</p>
+            </div>
+              </div>
+            </div>
+          </div>
+      </div>
+     </section>
+  <script src="js/swiper-bundle.min.js"></script>
   <script src="js/mail.js"></script>
 </body>
 </html>
